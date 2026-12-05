@@ -1,0 +1,6 @@
+{
+  "name": "FitTrack Pro",
+  "description": "Smart personal fitness tracking platform for daily activities, workouts, goals, calendar, and progress analytics.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
